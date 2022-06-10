@@ -2,7 +2,8 @@
 > Automerge 1.0.1-preview7 vs Pigeon 1.4.0\
 > Time to perform number of cumulative updates
 
-![rect2136](https://user-images.githubusercontent.com/199934/173115919-7d3b7204-723b-4ee6-8fff-65872a71dc7e.png)
+![perf](https://user-images.githubusercontent.com/199934/173146641-1d3fc812-4e84-449f-adff-47cc6eceba68.svg)
+
 
 ```javascript
 // test.js
