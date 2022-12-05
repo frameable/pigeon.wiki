@@ -1,6 +1,7 @@
 > #### June 2022
 > Automerge 1.0.1-preview7 vs Pigeon 1.4.0\
-> Time to perform number of cumulative updates
+> Time to perform number of cumulative updates\
+> Lower is better
 
 ![perf](https://user-images.githubusercontent.com/199934/173146641-1d3fc812-4e84-449f-adff-47cc6eceba68.svg)
 
